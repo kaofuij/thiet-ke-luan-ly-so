@@ -17,3 +17,9 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+# Vivado run outputs
+.jobs/
+design_1_*_synth_1/
+impl_1/
+synth_1/
